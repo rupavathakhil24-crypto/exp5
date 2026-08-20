@@ -3,12 +3,12 @@ pipeline {
   stages {
     stage('commit') {
       steps {
-        sh'javac Helloworld.java'
+        sh'javac HelloWorld.java'
       }
     }
     stage('Run') {
       steps {
-        sh 'java Helloworld'
+        sh 'java HelloWorld'
       }
     }
   }
